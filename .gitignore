@@ -1,0 +1,120 @@
+# -----------------------------------------------------------------------------
+# Node, Vite, TypeScript
+# -----------------------------------------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.cache/
+.parcel-cache/
+.turbo/
+.npm/
+.pnpm-store/
+*.tgz
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -----------------------------------------------------------------------------
+# Environment files — never commit real values
+# Keep .env.example tracked; it holds placeholders only.
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------------------------------------------------------
+# Firebase Hosting, emulators, and debug output
+# -----------------------------------------------------------------------------
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+firestore-debug.log
+ui-debug.log
+pubsub-debug.log
+database-debug.log
+storage-debug.log
+.runtimeconfig.json
+
+# Emulator data exports and local emulator state
+emulator-data/
+.emulator/
+firebase-export-*/
+firestore-export-*/
+**/firebase-export-*/
+**/firestore-export-*/
+
+# -----------------------------------------------------------------------------
+# Cloud Functions build output and local env
+# -----------------------------------------------------------------------------
+functions/lib/
+functions/node_modules/
+functions/.env
+functions/.env.*
+functions/coverage/
+
+# -----------------------------------------------------------------------------
+# Firebase service-account and Admin SDK JSON keys
+# -----------------------------------------------------------------------------
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+
+# -----------------------------------------------------------------------------
+# Credentials and private keys
+# -----------------------------------------------------------------------------
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+*.crt
+*.cer
+credentials.json
+*-credentials.json
+google-credentials.json
+application_default_credentials.json
+google-services.json
+GoogleService-Info.plist
+
+# -----------------------------------------------------------------------------
+# Data exports, spreadsheets, and real business or staff data
+# -----------------------------------------------------------------------------
+*.csv
+*.xlsx
+*.xls
+*.ods
+data/
+exports/
+
+# Intentionally fake seed fixtures may be committed later under fixtures/sample/.
+# Keep only clearly fake sample data there — never real business or staff records.
+# Example path: fixtures/sample/menu.json
+!fixtures/sample/
+!fixtures/sample/**
+
+# -----------------------------------------------------------------------------
+# Editor and OS files
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
